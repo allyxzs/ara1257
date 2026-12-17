@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif">
+<rect width="900" height="420" fill="#050b1e"/>
+<text x="40" y="48" font-size="28" fill="#ffffff">ARA 1257 - cumulative cash wave (demo)</text>
+<rect x="70.0" y="298.4" width="52" height="31.6" rx="9" fill="#3b82f6" opacity="0.55"/><text x="70.0" y="362" font-size="15" fill="#c7d2e0">07</text>
+<rect x="193.3" y="292.1" width="52" height="37.9" rx="9" fill="#3b82f6" opacity="0.55"/><text x="193.3" y="362" font-size="15" fill="#c7d2e0">08</text>
+<rect x="316.7" y="315.1" width="52" height="14.9" rx="9" fill="#3b82f6" opacity="0.55"/><text x="316.7" y="362" font-size="15" fill="#c7d2e0">09</text>
+<rect x="440.0" y="277.8" width="52" height="52.2" rx="9" fill="#3b82f6" opacity="0.55"/><text x="440.0" y="362" font-size="15" fill="#c7d2e0">10</text>
+<rect x="563.3" y="281.8" width="52" height="48.2" rx="9" fill="#3b82f6" opacity="0.55"/><text x="563.3" y="362" font-size="15" fill="#c7d2e0">11</text>
+<rect x="686.7" y="274.9" width="52" height="55.1" rx="9" fill="#3b82f6" opacity="0.55"/><text x="686.7" y="362" font-size="15" fill="#c7d2e0">12</text>
+<polyline points="80.0,298.4 228.0,260.5 376.0,245.6 524.0,193.3 672.0,145.1 820.0,90.0" fill="none" stroke="#818cf8" stroke-width="5" stroke-linejoin="round"/>
+</svg>
