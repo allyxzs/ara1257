@@ -1,0 +1,40 @@
+{
+  "months": [
+    {
+      "month": "2026-07",
+      "inflow": 42000,
+      "outflow": 36500,
+      "goal": 6000
+    },
+    {
+      "month": "2026-08",
+      "inflow": 45500,
+      "outflow": 38900,
+      "goal": 6000
+    },
+    {
+      "month": "2026-09",
+      "inflow": 39800,
+      "outflow": 37200,
+      "goal": 6000
+    },
+    {
+      "month": "2026-10",
+      "inflow": 51200,
+      "outflow": 42100,
+      "goal": 7000
+    },
+    {
+      "month": "2026-11",
+      "inflow": 48900,
+      "outflow": 40500,
+      "goal": 7000
+    },
+    {
+      "month": "2026-12",
+      "inflow": 53400,
+      "outflow": 43800,
+      "goal": 7000
+    }
+  ]
+}
